@@ -1,0 +1,1 @@
+import{a as e,c as t,i as n}from"./route.CTx6_KLW.js";var r=document.querySelector(`[data-state]`),i=n();r.textContent=t(e(r.dataset.state),i),document.querySelector(`[data-day="${i.day}"]`)?.classList.add(`is-today`);
